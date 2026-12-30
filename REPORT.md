@@ -22,3 +22,4 @@ Old snapshot data, no competitor price, no customer feedback.
 
 ## Recommendations
 Target month-to-month + low tenure + high charges customers with discount / 1-year contract offer.
+PR: Final churn model ready for review.
